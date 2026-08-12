@@ -9,7 +9,7 @@
   "dependencies": {
     "@meclaw/core": "workspace:*",
     "postgres": "^3.4.9",
-    "unpdf": "^1.6.2"
+    "unpdf": "^1.8.0"
   },
   "scripts": {
     "seed": "jiti scripts/seed.ts",
@@ -18,6 +18,6 @@
   },
   "devDependencies": {
     "jiti": "^2.7.0",
-    "vitest": "^4.1.7"
+    "vitest": "^4.1.10"
   }
 }
